@@ -17,6 +17,12 @@
     "${workspaceFolder}/."
     ],
     "cSpell.language": "en, ru-RU",
+    "cSpell.words": [
+        "MMAC",
+        "обратку",
+        "Однозонное",
+        "перерегулирование"
+    ],
     
 
 }
